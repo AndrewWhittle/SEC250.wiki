@@ -25,9 +25,13 @@
 * SABSA(business focused)
 >* Open, generic, scalable methodology for information security
 >* Six layers, five vertical layers
->* Service Security Management Architecture Layer(Horizontal Layer): Service delivery managemtn
+>* Service Security Management Architecture Layer(Horizontal Layer): Service delivery management
 >* Contextual: Business users provide business requirements
 >>* Conceptual: Architect provides overall context to the business requirements
 >>>* Logical: Designers provide system engineers with model viewing business as a system
 >>>>* Physical: Builder provides physical security
 >>>>>* Component Security: tradesmen work on specifications given by the builder and work with specialist and system components
+* Pillars of security
+>* People: strongest and weakest pillars of information security
+>* Organization of Information Security: In an organization, everybody down the line should be involved in information security
+>* The Need for Independence: Technology is usually headed by a ChiefTechnology Officer or Chief Information Officer who is supported by IT managers and operation staff. However, it's important to watch for conflicts of interest that would lead to security vulnerabilities
