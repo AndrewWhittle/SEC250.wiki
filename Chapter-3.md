@@ -35,3 +35,7 @@
 >* People: strongest and weakest pillars of information security
 >* Organization of Information Security: In an organization, everybody down the line should be involved in information security
 >* The Need for Independence: Technology is usually headed by a ChiefTechnology Officer or Chief Information Officer who is supported by IT managers and operation staff. However, it's important to watch for conflicts of interest that would lead to security vulnerabilities
+* CIA Triad
+>* Confidentiality: Information that is secret or sensitive should remain that way
+>* Integrity: Information should not be manipulated or changed
+>* Availability: Information should be available as it is needed
