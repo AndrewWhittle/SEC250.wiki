@@ -1,1 +1,1 @@
-Welcome to the SEC250 wiki!
+* [Chapter 3](https://github.com/AndrewWhittle/SEC250/wiki/Chapter-3)
