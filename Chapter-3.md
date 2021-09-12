@@ -22,3 +22,12 @@
 * "defense-in-depth"
 >* builds over layered security
 >* Adds additional mechanisms for monitoring, alerting and emergency response
+* SABSA(business focused)
+>* Open, generic, scalable methodology for information security
+>* Six layers, five vertical layers
+>* Service Security Management Architecture Layer(Horizontal Layer): Service delivery managemtn
+>* Contextual: Business users provide business requirements
+>>* Conceptual: Architect provides overall context to the business requirements
+>>>* Logical: Designers provide system engineers with model viewing business as a system
+>>>>* Physical: Builder provides physical security
+>>>>>* Component Security: tradesmen work on specifications given by the builder and work with specialist and system components
